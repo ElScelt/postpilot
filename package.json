@@ -51,13 +51,13 @@
     "zod": "4.6.5"
   },
   "devDependencies": {
-    "@types/node": "22.20.4",
+    "@types/node": "22.20.8",
     "@types/react": "19.3.0",
     "@types/react-dom": "19.3.0",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.3.5",
-    "tsx": "4.23.15",
+    "eslint-config-next": "16.5.1",
+    "tsx": "4.23.16",
     "typescript": "5.9.3",
-    "typescript-eslint": "8.70.0"
+    "typescript-eslint": "8.75.0"
   }
 }
